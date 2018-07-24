@@ -41,6 +41,8 @@ Section / flag
 <" quote
 
 <=| table
+|= tr
+| td
 ```
 
 Tables
