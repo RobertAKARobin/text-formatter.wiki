@@ -42,12 +42,12 @@ Section / flag
 <` code
 <" quote
 
-<=(\s*)| table
+<=(|?) table
 ```
 
 Tables
 ```
-<=|#Name|#Age|#Location
+<= #Name|#Age|#Location
 |=|Bilbo|111|Hobbiton
 |=|Frodo|50|Shire
 />
