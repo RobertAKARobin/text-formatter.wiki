@@ -38,6 +38,7 @@ Section / flag
 [123
 [abc
 [iii
+[code
 [table
 [quote
 ```
@@ -89,10 +90,10 @@ We the people shall:
 - Do the other thing
 
 In this order:
-[123
-- The first
-- The second
-- The third
-/]
+    [123
+    - The first
+    - The second
+    - The third
+    /]
 /]
 ```
