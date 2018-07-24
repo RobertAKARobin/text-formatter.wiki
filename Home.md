@@ -33,14 +33,14 @@ No content
 Section / flag
 ```
 <-
-<1(.?)
-<a(.?)
-<A(.?)
-<i(.?)
+<1.
+<a.
+<A.
+<i.
 <` code
 <" quote
 
-<=(|?) table
+<=| table
 ```
 
 Tables
