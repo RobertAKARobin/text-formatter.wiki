@@ -40,8 +40,8 @@ Section / flag
 <` code
 <" quote
 
-<=| table
-|= tr
+<=(\s*)| table/tr
+|=(\s*)| tr/td
 | td
 ```
 
