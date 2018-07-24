@@ -17,7 +17,7 @@ Inline with attributes
 
 Block
 ```
-// -   li
+-   li
 >   blockquote
 #   h1
 ##  h2
@@ -34,25 +34,25 @@ No content
 
 Section / flag
 ```
-[---
-[123
-[abc
-[ABC
-[iii
-[code
-[table
-[quote
+<-
+<1(.?)
+<a(.?)
+<A(.?)
+<i(.?)
+<` code
+<" quote
+
+<=(\s*)| table
 ```
 
 Tables
 ```
-[table
-|=|#Name|#Age|#Location
+<=|#Name|#Age|#Location
 |=|Bilbo|111|Hobbiton
 |=|Frodo|50|Shire
-/]
+/>
 
-[table
+<=
 |#Name
 |#Age
 |#Location
@@ -64,16 +64,19 @@ Tables
 |Frodo
 |50
 |Shire
-/]
+/>
 
-[table
+<=
 |#Name
 |#Age|#Location|=
 |Bilbo|111
+|Hobbiton|=|Frodo|50|Shire />
+ 
+<=|Bilbo|111
 |Hobbiton|=|Frodo|50|Shire
-/]
+/>
 
-[table |#Name|#Age|#Location|=|Bilbo|111|Hobbiton|=|Frodo|50|Shire /]
+<= |#Name|#Age|#Location|=|Bilbo|111|Hobbiton|=|Frodo|50|Shire />
 ```
 
 Scratchpad
@@ -85,16 +88,31 @@ Scratchpad
 
 We the people shall:
 
-[---
-- Do this
+{- Do this
 - Do that
 - Do the other thing
 
 In this order:
-    [123
-    - The first
+    {1. The first
     - The second
+        {- Sub
+        /}
     - The third
-    /]
-/]
+    /}
+/}
+
+{- Do this
+- Do that
+- Do the other thing
+}
+
+{- Do this
+- Do that
+- Do the other thing
+/}
+
+<- Do this
+- Do that
+- Do the other thing
+/>
 ```
