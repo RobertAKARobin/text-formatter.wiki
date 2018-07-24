@@ -11,8 +11,8 @@ __  u
 
 Inline with attributes
 ```
-a
-img
+[text](href)  a
+![text](src)  img
 ```
 
 Block
