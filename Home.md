@@ -43,6 +43,7 @@ Section / flag
 <=(\s*)| table/tr
 |=(\s*)| tr/td
 | td
+|# th
 ```
 
 Tables
