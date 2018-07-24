@@ -65,3 +65,26 @@ Tables...?
 
 [table |#Name|#Age|#Location|=|Bilbo|111|Hobbiton|=|Frodo|50|Shire /]
 ```
+
+Scratchpad
+```
+# THE US Constitution
+
+## Article I
+### Section A
+
+We the people shall:
+
+[ul
+- Do this
+- Do that
+- Do the other thing
+
+In this order:
+[ol
+- The first
+- The second
+- The third
+/]
+/]
+```
