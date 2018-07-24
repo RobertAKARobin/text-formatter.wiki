@@ -31,7 +31,7 @@ Section / flag
 [ul
 [ol
 [table
-[blockquote
+[quote
 ```
 
 Tables...?
