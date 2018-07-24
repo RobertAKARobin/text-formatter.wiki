@@ -17,8 +17,6 @@ Inline with attributes
 
 Block
 ```
--   li
->   blockquote
 #   h1
 ##  h2
 ### h3
