@@ -16,7 +16,7 @@ img
 
 Block
 ```
--   li
+// -   li
 >   blockquote
 #   h1
 ##  h2
@@ -26,15 +26,22 @@ Block
 ######  h6
 ```
 
+No content
+```
+-----
+```
+
 Section / flag
 ```
-[ul
-[ol
+[---
+[123
+[abc
+[iii
 [table
 [quote
 ```
 
-Tables...?
+Tables
 ```
 [table
 |=|#Name|#Age|#Location
@@ -75,13 +82,13 @@ Scratchpad
 
 We the people shall:
 
-[ul
+[---
 - Do this
 - Do that
 - Do the other thing
 
 In this order:
-[ol
+[123
 - The first
 - The second
 - The third
