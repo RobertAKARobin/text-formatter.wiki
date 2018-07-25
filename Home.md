@@ -32,15 +32,15 @@ No content
 
 Section / flag
 ```
-<-
-<1.
-<a.
-<A.
-<i.
-<` code
-<" quote
+[-
+[1.
+[a.
+[A.
+[i.
+[` code
+[" quote
 
-<=(\s*)(?=|) table/tr
+[=(\s*)(?=|) table/tr
 |=(\s*)(?=|) tr/td
 | td
 |# th
@@ -48,12 +48,12 @@ Section / flag
 
 Tables
 ```
-<= #Name|#Age|#Location
+[= #Name|#Age|#Location
 |=|Bilbo|111|Hobbiton
 |=|Frodo|50|Shire
-/>
+/]
 
-<=
+[=
 |#Name
 |#Age
 |#Location
@@ -65,19 +65,19 @@ Tables
 |Frodo
 |50
 |Shire
-/>
+/]
 
-<=
+[=
 |#Name
 |#Age|#Location|=
 |Bilbo|111
-|Hobbiton|=|Frodo|50|Shire />
+|Hobbiton|=|Frodo|50|Shire /]
  
-<=|Bilbo|111
+[=|Bilbo|111
 |Hobbiton|=|Frodo|50|Shire
-/>
+/]
 
-<= |#Name|#Age|#Location|=|Bilbo|111|Hobbiton|=|Frodo|50|Shire />
+[= |#Name|#Age|#Location|=|Bilbo|111|Hobbiton|=|Frodo|50|Shire /]
 ```
 
 Scratchpad
@@ -89,14 +89,16 @@ Scratchpad
 
 We the people shall:
 
-<- Do this
+[- Do this
 - Do that
 - Do the other thing
 
 In this order:
-    <1. The first
+[   1. The first
     - The second
-        <- Sub />
-    - The third />
-/>
+        [- Sub
+        /]
+    - The third
+    /]
+/]
 ```
