@@ -27,7 +27,7 @@ Block
 
 No content
 ```
------  hr
+---  hr
 ```
 
 Section / flag
