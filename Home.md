@@ -17,6 +17,10 @@ Inline with attributes
 
 Block
 ```
+|   td
+|#  th
+-   li
+|=(\s*)(?=|) tr/td
 #   h1
 ##  h2
 ### h3
@@ -41,9 +45,6 @@ Section / flag
 [" quote
 
 [=(\s*)(?=|) table/tr
-|=(\s*)(?=|) tr/td
-| td
-|# th
 ```
 
 Tables
