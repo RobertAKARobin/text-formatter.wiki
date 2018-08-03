@@ -111,7 +111,7 @@ In this order:
 * Line 3  
 Also line 3  
 Also also line 3
-  1.Sub 1
+  1. Sub 1
   - Sub 2
   - Sub 3  
     Also sub 3  
