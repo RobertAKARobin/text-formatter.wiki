@@ -93,16 +93,15 @@ Scratchpad
 
 We the people shall:
 
-[- Do this
+[-Do this
 - Do that
 - Do the other thing
+/]
 
 In this order:
-[   1. The first
+[   1.The first
     - The second
-        [- Sub
-        /]
+        [- Sub /]
     - The third
-    /]
 /]
 ```
