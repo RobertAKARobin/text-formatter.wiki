@@ -9,12 +9,6 @@ __  u
 ''  q
 ```
 
-Inline with attributes
-```
-[text](href)  a
-![text](src)  img
-```
-
 Block
 ```
 #   h1
@@ -25,20 +19,13 @@ Block
 ######  h6
 ```
 
-No content
-```
----  hr
-```
-
 Section / flag
 ```
-[-
-[1.
-[a.
-[A.
-[i.
-[` code
-[" quote
+--
+1.
+a.
+A.
+i.
 [=(\s*)(?=|) table/tr
 ```
 
@@ -93,26 +80,19 @@ Scratchpad
 
 We the people shall:
 
-[-Do this
+--Do this
 - Do that
-- Do the other thing
-/]
+- Do the other thing in
+  --Step 1
+  - Step 2
+  -/
+Then you're done.
+  --This list has 1 step.
+  -/
+-/
 
-In this order:
-[   1.The first
-    - The second
-        [- Sub /]
-    - The third
-/]
+1.Reduce
+- Reuse
+- Recycle
+-/
 ```
-
-* Line 1
-* Line 2
-* Line 3  
-Also line 3  
-Also also line 3
-  1. Sub 1
-  - Sub 2
-  - Sub 3  
-    Also sub 3  
-???
