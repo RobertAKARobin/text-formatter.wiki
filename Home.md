@@ -26,6 +26,7 @@ Section / flag
 a.
 A.
 i.
+I.
 [=(\s*)(?=|) table/tr
 ```
 
